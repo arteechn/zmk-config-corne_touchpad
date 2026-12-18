@@ -88,7 +88,7 @@
 &trans     &kp NUMBER_1        &kp NUMBER_2  &kp NUMBER_3        &kp NUMBER_4             &kp N5         &kp NUMBER_6          &kp N7                        &kp N8                   &kp N9            &kp N0              &kp LA(BSPC)
 &kp TILDE  &mt LEFT_GUI GRAVE  &kp MINUS     &mt LEFT_ALT EQUAL  &mt LEFT_SHIFT ASTERISK  &kp CARET      &kp LEFT_BRACKET      &mt LEFT_SHIFT RIGHT_BRACKET  &mt LEFT_ALT LEFT_BRACE  &kp RIGHT_BRACE   &mt LEFT_GUI COLON  &mt LEFT_CONTROL DOUBLE_QUOTES
 &kp PIPE   &kp EXCLAMATION     &kp AT        &kp HASH            &kp DOLLAR               &kp PERCENT    &kp LEFT_PARENTHESIS  &kp RIGHT_PARENTHESIS         &kp LESS_THAN            &kp GREATER_THAN  &kp QUESTION        &kp AMPERSAND
-                                             &kp LEFT_GUI        &trans                   &trans         &trans                &trans                        &trans
+                                             &trans              &trans                   &trans         &trans                &trans                        &trans
             >;
 
             label = "NumsSymbs";
@@ -96,10 +96,10 @@
 
         BLE_Lighting {
             bindings = <
-&trans  &bt BT_PRV  &bt BT_NXT  &bt BT_CLR  &trans  &trans            &kp F1      &kp F2  &kp F3  &kp F4   &kp F5           &kp F6
-&trans  &trans      &trans      &trans      &trans  &trans            &kp F7      &kp F8  &kp F9  &kp F10  &kp F11          &kp F12
-&trans  &trans      &trans      &trans      &trans  &bt BT_CLR_ALL    &bl BL_TOG  &trans  &trans  &trans   &rgb_ug RGB_EFF  &rgb_ug RGB_TOG
-                                &trans      &trans  &trans            &trans      &trans  &trans
+&trans       &bt BT_PRV  &bt BT_NXT  &bt BT_CLR  &trans  &trans            &kp F1      &kp F2  &kp F3  &kp F4   &kp F5           &kp F6
+&trans       &trans      &trans      &trans      &trans  &trans            &kp F7      &kp F8  &kp F9  &kp F10  &kp F11          &kp F12
+&bootloader  &trans      &trans      &trans      &trans  &bt BT_CLR_ALL    &bl BL_TOG  &bootloader  &trans  &trans   &rgb_ug RGB_EFF  &rgb_ug RGB_TOG
+                                     &trans      &trans  &trans            &trans      &trans  &trans
             >;
 
             label = "BLE_Lighting";
