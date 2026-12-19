@@ -127,10 +127,9 @@
         reg = <0>;
         spi-max-frequency = <1000000>;
         status = "okay";
-        dr-gpios = <&gpio1 04 (GPIO_ACTIVE_HIGH)>;
+        data-ready-gpios = <&gpio1 04 (GPIO_ACTIVE_HIGH)>;
         sensitivity = "1x";
-        // sleep;
-        no-taps;
+        // primary-tap-enable omitted (taps disabled, equivalent to no-taps)
     };
 };
 //INPUT_TRANSFORM_XY_SWAP
