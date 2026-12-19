@@ -5,6 +5,7 @@
  */
 
 #include "cornepad.dtsi"
+#include <behaviors/runtime_macro.dtsi>
 
 #include <dt-bindings/zmk/outputs.h>
 #include <zephyr/dt-bindings/input/input-event-codes.h>
