@@ -74,10 +74,10 @@
 
         macOS {
             bindings = <
-&trans            &trans              &trans  &trans  &trans  &trans    &trans  &trans  &trans  &trans  &trans                  &kp LA(BACKSPACE)
-&mt LEFT_GUI TAB  &mt LEFT_CONTROL A  &trans  &trans  &trans  &trans    &trans  &trans  &trans  &trans  &mt LEFT_CONTROL SEMI   &mt LEFT_GUI APOS
-&trans            &trans              &trans  &trans  &trans  &trans    &trans  &trans  &trans  &trans  &trans                  &trans
-                                              &trans  &trans  &trans    &trans  &trans  &trans
+&trans  &trans  &trans  &trans  &trans  &trans    &trans  &trans  &trans  &trans  &trans  &trans
+&trans  &trans  &trans  &trans  &trans  &trans    &trans  &trans  &trans  &trans  &trans  &trans
+&trans  &trans  &trans  &trans  &trans  &trans    &trans  &trans  &trans  &trans  &trans  &trans
+                        &trans  &trans  &trans    &trans  &trans  &trans
             >;
 
             label = "macOS";
@@ -116,17 +116,6 @@
             label = "NumsSymbs";
         };
 
-        BLE_Lighting {
-            bindings = <
-&trans       &bt BT_PRV  &bt BT_NXT  &bt BT_CLR  &trans  &trans            &kp F1      &kp F2  &kp F3  &kp F4   &kp F5           &kp F6
-&trans       &trans      &trans      &trans      &trans  &trans            &kp F7      &kp F8  &kp F9  &kp F10  &kp F11          &kp F12
-&bootloader  &trans      &trans      &trans      &trans  &bt BT_CLR_ALL    &bl BL_TOG  &bootloader  &trans  &trans   &rgb_ug RGB_EFF  &rgb_ug RGB_TOG
-                                     &trans      &trans  &trans            &trans      &trans  &trans
-            >;
-
-            label = "BLE_Lighting";
-        };
-
         Movement_Mac {
             bindings = <
 &trans  &trans     &trans     &trans     &trans     &trans    &trans  &trans  &trans  &trans         &kp LG(LS(N4))  &trans
@@ -137,18 +126,29 @@
 
             label = "MoveMac";
         };
+
+        BLE_Lighting {
+            bindings = <
+&trans       &bt BT_PRV  &bt BT_NXT  &bt BT_CLR  &trans  &trans            &kp F1      &kp F2  &kp F3  &kp F4   &kp F5           &kp F6
+&trans       &trans      &trans      &trans      &trans  &trans            &kp F7      &kp F8  &kp F9  &kp F10  &kp F11          &kp F12
+&bootloader  &trans      &trans      &trans      &trans  &bt BT_CLR_ALL    &bl BL_TOG  &bootloader  &trans  &trans   &rgb_ug RGB_EFF  &rgb_ug RGB_TOG
+                                     &trans      &trans  &trans            &trans      &trans  &trans
+            >;
+
+            label = "BLE_Lighting";
+        };
     };
 
     conditional_layers {
         compatible = "zmk,conditional-layers";
 
-        BLE {
-            if-layers = <3 4>;
+        Movement_Mac {
+            if-layers = <1 3>;
             then-layer = <5>;
         };
 
-        Movement_Mac {
-            if-layers = <1 3>;
+        BLE {
+            if-layers = <3 4>;
             then-layer = <6>;
         };
     };
